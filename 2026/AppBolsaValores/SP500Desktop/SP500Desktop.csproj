@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>SP500Desktop</RootNamespace>
+    <AssemblyName>SP500Desktop</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="config.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="datos_ejemplo.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

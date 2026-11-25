@@ -1,0 +1,11 @@
+C:\Users\FER\source\repos\GeneradorISO8583\bin\Debug\GeneradorISO8583.exe.config
+C:\Users\FER\source\repos\GeneradorISO8583\bin\Debug\GeneradorISO8583.exe
+C:\Users\FER\source\repos\GeneradorISO8583\bin\Debug\GeneradorISO8583.pdb
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.csproj.AssemblyReference.cache
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.Form1.resources
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.Properties.Resources.resources
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.csproj.GenerateResource.cache
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.csproj.CoreCompileInputs.cache
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.exe
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.pdb
+C:\Users\FER\source\repos\GeneradorISO8583\obj\Debug\GeneradorISO8583.exe.config
