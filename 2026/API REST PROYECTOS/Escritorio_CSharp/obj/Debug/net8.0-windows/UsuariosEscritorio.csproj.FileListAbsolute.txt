@@ -1,0 +1,14 @@
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\bin\Debug\net8.0-windows\UsuariosEscritorio.exe
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\bin\Debug\net8.0-windows\UsuariosEscritorio.deps.json
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\bin\Debug\net8.0-windows\UsuariosEscritorio.runtimeconfig.json
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\bin\Debug\net8.0-windows\UsuariosEscritorio.dll
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\bin\Debug\net8.0-windows\UsuariosEscritorio.pdb
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.AssemblyInfoInputs.cache
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.AssemblyInfo.cs
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.csproj.CoreCompileInputs.cache
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.dll
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\refint\UsuariosEscritorio.dll
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.pdb
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\UsuariosEscritorio.genruntimeconfig.cache
+C:\Users\FER\OneDrive\Escritorio\API PROYECTOS\Escritorio_CSharp\obj\Debug\net8.0-windows\ref\UsuariosEscritorio.dll

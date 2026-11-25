@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usuarios - API REST</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:850px;margin:30px auto;padding:0 16px;background:#f5f5f5;color:#222}h1{margin-bottom:8px}.panel{background:white;padding:18px;border-radius:12px;margin:16px 0;box-shadow:0 2px 8px #0001}input{padding:10px;margin:5px 5px 5px 0;max-width:100%;box-sizing:border-box}button{padding:10px 14px;margin:4px;border:0;border-radius:7px;background:#333;color:white;cursor:pointer}button:hover{opacity:.85}.usuario{border-top:1px solid #ddd;padding:12px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.usuario button{margin-left:3px}.mensaje{color:#444;min-height:22px}
+</style>
+</head>
+<body>
+<h1>Administrar usuarios</h1><p>Esta página utiliza la misma API REST de Node.js y Express.</p>
+<section class="panel">
+<h2 id="formTitle">Registrar usuario</h2>
+<input id="nombre" placeholder="Nombre" autocomplete="name">
+<input id="correo" placeholder="Correo" type="email" autocomplete="email">
+<button onclick="guardar()" id="guardarBtn">Registrar</button><button onclick="limpiar()">Limpiar</button>
+<p class="mensaje" id="mensaje"></p>
+</section>
+<section class="panel"><h2>Usuarios</h2><button onclick="cargar()">Actualizar lista</button><div id="lista"></div></section>
+<script>
+const API='http://localhost:3000/usuarios';
+let idSeleccionado=null;
+async function peticion(url,metodo='GET',datos=null){const opciones={method:metodo,headers:{'Content-Type':'application/json'}};if(datos)opciones.body=JSON.stringify(datos);const r=await fetch(url,opciones);const t=await r.text();let d={};try{d=t?JSON.parse(t):{}}catch{}if(!r.ok)throw new Error(d.mensaje||'Error HTTP '+r.status);return d;}
+function mostrarMensaje(t){document.getElementById('mensaje').textContent=t;}
+function limpiar(){idSeleccionado=null;document.getElementById('nombre').value='';document.getElementById('correo').value='';document.getElementById('formTitle').textContent='Registrar usuario';document.getElementById('guardarBtn').textContent='Registrar';mostrarMensaje('');}
+async function guardar(){const nombre=document.getElementById('nombre').value.trim(),correo=document.getElementById('correo').value.trim();if(!nombre||!correo){mostrarMensaje('Escribe nombre y correo.');return;}try{if(idSeleccionado===null){await peticion(API,'POST',{nombre,correo});mostrarMensaje('Usuario registrado.');}else{await peticion(API+'/'+idSeleccionado,'PUT',{nombre,correo});mostrarMensaje('Usuario actualizado.');}limpiar();await cargar();}catch(e){mostrarMensaje(e.message);}}
+async function cargar(){const lista=document.getElementById('lista');try{const usuarios=await peticion(API);lista.replaceChildren();if(!usuarios.length){lista.textContent='No hay usuarios registrados.';return;}usuarios.forEach(u=>{const fila=document.createElement('div');fila.className='usuario';const info=document.createElement('div');info.textContent=`${u.id}. ${u.nombre} — ${u.correo}`;const acciones=document.createElement('div');const editar=document.createElement('button');editar.textContent='Editar';editar.onclick=()=>{idSeleccionado=u.id;document.getElementById('nombre').value=u.nombre;document.getElementById('correo').value=u.correo;document.getElementById('formTitle').textContent='Actualizar usuario #'+u.id;document.getElementById('guardarBtn').textContent='Guardar cambios';};const borrar=document.createElement('button');borrar.textContent='Eliminar';borrar.onclick=async()=>{if(!confirm('¿Eliminar a '+u.nombre+'?'))return;try{await peticion(API+'/'+u.id,'DELETE');mostrarMensaje('Usuario eliminado.');await cargar();}catch(e){mostrarMensaje(e.message);}};acciones.append(editar,borrar);fila.append(info,acciones);lista.append(fila);});}catch(e){lista.textContent='No se pudo conectar: '+e.message;}}
+cargar();
+</script>
+</body></html>
